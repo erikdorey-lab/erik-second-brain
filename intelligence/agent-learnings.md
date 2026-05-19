@@ -32,9 +32,9 @@ The self-improving layer of the vault. Two tiers: **Active Rules** (always read,
 
 **New learnings** go to [[agent-learnings-log]] as dated entries.
 
-**Monthly compression:** Scan the log, identify patterns confirmed across multiple sessions, promote them to Active Rules here.
+**Monthly compression** (see [[prioritization-ritual]] for the full checklist): First Monday of each month or when the log exceeds ~150 lines of new entries. Scan [[agent-learnings-log]], find patterns confirmed across 2+ sessions, compress them into Active Rules here, mark log entries as "→ *Absorbed into Active Rules*." Keep Active Rules under 50 lines. If a rule is growing stale or contradicted, update or remove it.
 
-**When a rule changes:** Update or delete it here directly.
+**When a rule changes:** Update or delete it here directly. If a log entry contradicts an active rule, the rule wins (it's the more recent compression). If the rule is actually wrong, fix it.
 
 ## Related
 

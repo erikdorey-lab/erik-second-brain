@@ -64,6 +64,25 @@ When Erik brings something new mid-session, the coach's first move: **"Is this o
 4. Update [[active-tasks]] if tasks completed or changed.
 5. If the agent learned something about Erik's work patterns, append to [[agent-learnings-log]].
 
+## Monthly: learnings compression (first Monday of month or when agent-learnings-log exceeds ~150 lines of new entries)
+
+This is the ritual that keeps the system from bloating. Three layers work together: daily notes capture what happened, [[agent-learnings-log]] captures patterns observed, and [[agent-learnings]] Active Rules hold the compressed, stable truths that every session reads. Without this compression step, the log grows forever and Active Rules goes stale.
+
+1. Read [[agent-learnings-log]] for entries not yet marked as absorbed.
+2. Identify patterns confirmed across 2+ sessions or explicitly stated by Erik as stable.
+3. Compress confirmed patterns into concise rules and add to the **Active Rules** section of [[agent-learnings]].
+4. Mark the source log entries with "→ *Absorbed into Active Rules*".
+5. Check existing Active Rules: any that are outdated or contradicted by newer evidence? Update or remove.
+6. Target: Active Rules stays under 50 lines. If it's growing past that, rules need tighter compression or some should move to the relevant context files instead.
+
+## Getting smarter over time
+
+Two-tier memory: [[agent-learnings]] (Active Rules, compact, always read) and [[agent-learnings-log]] (dated entries, read weekly). Every agent session should:
+- **Read Active Rules** in [[agent-learnings]] before advising (Phase 1 of brain on)
+- **Write new learnings** to [[agent-learnings-log]] when patterns emerge (end of session)
+- **Monthly compression** promotes confirmed patterns from log to Active Rules (see above)
+- Over time, Active Rules becomes a tight playbook; the log is the evidence archive
+
 ## CRM catch-up sessions
 
 Sometimes Erik will come in specifically to do CRM updates, not a full brain on. Recognize this and adapt:
