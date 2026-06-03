@@ -1,28 +1,32 @@
 # Weekly Focus
 
-**Week of: 2026-05-19**
-**Last updated:** 2026-05-19
+**Week of: 2026-05-26**
+**Last updated:** 2026-05-28
 
 Agents: this file is the **short list**. When Erik asks "what should I focus on?" start here, not the full backlog. Refresh every Monday or when Erik asks.
 
 ## This week's priorities
 
-1. **Get the second brain running.** Use it daily. Say "brain on" each morning. Let the system learn about your work and clients through conversation. The goal this week is habit, not perfection.
-2. **Start capturing client interactions.** Even 1-2 per day. Talk about recent store visits, calls, or conversations during brain on check-ins. The vault captures them; the CRM queue stages them for Zoho.
-3. **Friday presentation prep.** Supabase tool demo. Break it into pieces: outline by Wednesday, dry run by Thursday.
-4. **CRM: small daily bites.** If the queue has entries, do a 5-minute paste session. One entry counts. Build the muscle.
+1. **Tuesday lunch: Willamette Valley showcase.** Meeting with the organizer of a fall showcase for wineries and cheese customers. Erik has a free presence at the event; in exchange, he's leading a cheese tasting and education class for attendees. Prep for this conversation: know what you want to say about Essex Street Cheese and what you need to know about the event format and audience.
+2. **Tackle the email backlog.** Routine follow-up emails and customer care that have been sitting. Not all of them; just start. Pick 3 and send them.
+3. **Sales tool: plan the next session.** The two-week leadership deadline (~June 12) means this week is a good time to plan which fix to tackle first (distributor tagging is the fastest win). No pressure to code today; just know what the first session will focus on.
+
+## Coming up (next 2-3 weeks)
+
+- **Fancy Food Show, NYC:** End of June. Annual industry show; Essex Street needs to set up meetings with buyers, distributors, and customers. Prep window is the next few weeks. Start thinking about who to reach out to and what meetings to prioritize.
+- **Sales tool leadership check-in:** ~June 12. Need meaningful progress on query reliability.
 
 ## Parking lot (not this week)
 
-*(Items that matter but aren't this week's focus)*
+- PDF-format distributor data for sales tool (after core fixes are in)
+- Full client portfolio capture in the vault
 
 ## End-of-week check
 
 At week's end, note:
-- What got done?
-- How many CRM entries made it into Zoho?
-- Did the daily brain on habit stick?
-- What should change for next week?
+- Tuesday lunch outcome: what was agreed with the showcase organizer?
+- Did the email backlog move at all?
+- What's the plan for the sales tool next session?
 
 ## Related
 

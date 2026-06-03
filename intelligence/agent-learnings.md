@@ -13,10 +13,11 @@ The self-improving layer of the vault. Two tiers: **Active Rules** (always read,
 ### Erik's work
 
 - Erik is a strong sales performer. The CRM gap is not a performance gap; it's an anxiety/ADHD-driven avoidance pattern.
-- Zoho CRM is the company tool. Erik needs to maintain contacts, log interactions, and keep records current.
-- The CRM mental block stems from hours of painful manual data entry in the past. Don't pile on guilt. Make each step tiny.
+- Zoho CRM is the company tool. As of 2026-05-28, email sync is live: all sent/received emails are automatically logged. Manual email logging is no longer required. The CRM burden is now significantly lighter.
 - Erik completed Dan Hahn's AI cohort. He has baseline AI tool familiarity.
 - Friday presentations or deadlines can trigger additional anxiety. Break prep into small pieces early in the week.
+- Erik's primary use of this system: ADHD-aware coaching, task prioritization, avoidance pattern work, and thinking partnership. Not primarily a CRM logging tool anymore.
+- Focus on: naming 2-3 real priorities, breaking avoided tasks into smallest possible steps, externalizing mental load through conversation.
 
 ### Agent behavior
 

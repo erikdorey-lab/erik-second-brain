@@ -4,6 +4,11 @@ This file is the personal operating profile for AI agents: how Erik works, what 
 
 ## Energy and rhythm
 
+**Schedule structure:**
+- Morning: team meetings with East Coast colleagues and European partners (Zoom calls). These provide structure.
+- Post-meeting: unstructured self-directed time. This is where the ADHD gap hits hardest.
+- Erik is the only West Coast person on his team; no local colleagues for ambient accountability.
+
 **High-energy windows:**
 - *(To be discovered through check-ins. Note patterns here as they emerge.)*
 
@@ -14,30 +19,48 @@ This file is the personal operating profile for AI agents: how Erik works, what 
 
 Erik self-identifies as having ADHD. Key manifestations relevant to this system:
 
-- **Task avoidance for anxiety-triggering work.** The CRM mental block is the primary example. Not about capability or laziness; it's about the emotional weight of opening the tool and facing the backlog.
+- **Task initiation is the primary barrier, not execution.** Once Erik starts a task and gets into the swing, he can see it through to completion. The wall is getting started, especially in unstructured time.
+- **Self-motivation without external structure is difficult.** Performs better with accountability, external prompts, or a clear on-ramp into the work.
 - **Mental blocks that are hard to break through once formed.** When avoidance solidifies into a pattern, it becomes self-reinforcing.
-- **Paralysis when tasks feel too big.** The antidote is making the next step absurdly small.
+- **Paralysis when tasks feel too big or unclear.** The antidote is making the next step absurdly small and concrete.
+- **Post-meeting drift.** After morning calls end, the drop into unstructured time is where momentum dies. This is the highest-leverage window to address.
 
-**What helps (to be expanded):**
-- Making tasks fun or novel (the AI interface could help here)
-- Breaking work into tiny steps
-- Having a coach/accountability partner
-- *(Add more as patterns emerge)*
+**What helps:**
+- External structure and accountability (this system can provide this)
+- Naming just 2-3 priorities, not a long list
+- Clear, small first actions on each priority
+- Having a thinking partner to talk through what's heavy or stuck
+- Getting into the work; once started, momentum often carries through
 
 **What drains:**
-- Manual, repetitive data entry (the original CRM trauma)
-- Facing a large backlog with no clear starting point
-- *(Add more as patterns emerge)*
+- Unstructured open time with no clear on-ramp
+- Long lists without prioritization
+- Tasks that feel vague or too large
+- Manual, repetitive data entry (the original CRM source of avoidance)
 
 ## Working style
 
-*(To be filled in as the system learns Erik's patterns)*
-
-**Decision style:**
--
-
 **Task initiation (what helps Erik start hard things?):**
--
+- Talking through the task with a thinking partner
+- Making the first step extremely small and concrete
+- Having a session that ends with a clear "go do this first" action
+
+**Role of this system:**
+- Primary use: post-morning-meeting structure session. 5-10 minutes to name today's priorities and get an on-ramp into the work.
+- Secondary use: thinking partner when spinning, stuck, or avoiding something.
+- Not primarily a CRM logging tool (email sync handles most of that now).
+
+## Energy and tasks
+
+**Energizing work (lean into when momentum is low):**
+- Education: in-store tastings, staff trainings, cheese classes. Erik genuinely lights up around this work. It draws on deep expertise and tends to build momentum rather than drain it.
+- Client visits and relationship building
+- Working on interesting technical problems (the AI sales tool)
+
+**Draining work:**
+- Admin, follow-up emails, routine outreach that has no clear hook
+- Unstructured open time with no on-ramp
+- Tasks that feel vague or too large
 
 ## Wins to remember
 
@@ -47,6 +70,9 @@ Recent wins the coach should reference when morale matters:
 - Doing the hard work (travel, pavement-pounding) consistently
 - Took the step to build this system and invest in solving the CRM challenge
 - Completed Dan's AI cohort
+- Former lead educator at the Cheese School of San Francisco: deep expertise and teaching chops
+- Built and deployed an AI sales tool from scratch with no prior software development experience
+- Led Cowbell staff training May 2026: full team, 7 cheeses, strong execution
 
 ## Related
 
